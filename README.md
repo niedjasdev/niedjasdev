@@ -16,11 +16,11 @@ Este repositório representa minha evolução prática, com projetos voltados pa
 
 ## 🤖Tecnologias que possuo conhecimento
 
-<img src="https://skillicons.dev/icons?i=html,css,scss,js,ts,react,nodejs,express,postgres&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,scss,js,ts,tailwindcss,react,nodejs,express,postgres&theme=dark" />
 
 ## 🛠️ Ferramentas e Workflow
 
-<img src="https://skillicons.dev/icons?i=git,github,vercel,figma,postman,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,vercel,figma,postman,pnpm,vscode&theme=dark" />
 
 ## 🚀 Minha jornada de aprendizado:
 
